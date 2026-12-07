@@ -1,0 +1,72 @@
+# Stack do site Vitta Odonto (Docker Swarm + Traefik), no mesmo padrão do site Numerare.
+# Domínio: https://vittaodonto.com.br   (www redireciona para o domínio sem www)
+#
+# Não precisa de variáveis de ambiente.
+#
+# Certificado HTTPS: usa 'letsencrypttls' (validação pela porta 443), porque o DNS do domínio está
+# na Hostinger. O 'letsencryptresolver' valida pelo Cloudflare e não serve aqui.
+#
+# O contêiner baixa o site do GitHub (repositório público) ao iniciar.
+# Para atualizar depois de um "git push": Portainer > Services > serviço do Vitta >
+# "Update the service" (ele reinicia e baixa a versão nova).
+
+version: "3.7"
+
+services:
+  vitta-site:
+    image: nginx:alpine
+    command:
+      - sh
+      - -c
+      - |
+        set -e
+        wget -qO /tmp/site.tar.gz https://github.com/lucasscbf/VittaOdontoSite/archive/refs/heads/main.tar.gz
+        rm -rf /usr/share/nginx/html/*
+        tar -xzf /tmp/site.tar.gz -C /usr/share/nginx/html --strip-components=1
+        rm -rf /usr/share/nginx/html/deploy /usr/share/nginx/html/.gitignore /tmp/site.tar.gz
+        exec nginx -g 'daemon off;'
+    networks:
+      - ServPotainerNet
+    deploy:
+      mode: replicated
+      replicas: 1
+      resources:
+        limits:
+          cpus: '0.5'
+          memory: 128M
+      placement:
+        constraints:
+          - node.role == manager
+      labels:
+        - traefik.enable=true
+        - traefik.docker.network=ServPotainerNet
+
+        # ── site principal: vittaodonto.com.br ──
+        - traefik.http.routers.vitta-site.rule=Host(`vittaodonto.com.br`)
+        - traefik.http.routers.vitta-site.entrypoints=websecure
+        - traefik.http.routers.vitta-site.tls.certresolver=letsencrypttls
+        - traefik.http.routers.vitta-site.service=vitta-site
+        - traefik.http.services.vitta-site.loadbalancer.server.port=80
+
+        # ── www -> sem www ──
+        - traefik.http.routers.vitta-site-www.rule=Host(`www.vittaodonto.com.br`)
+        - traefik.http.routers.vitta-site-www.entrypoints=websecure
+        - traefik.http.routers.vitta-site-www.tls.certresolver=letsencrypttls
+        - traefik.http.routers.vitta-site-www.middlewares=vitta-www-redirect
+        - traefik.http.routers.vitta-site-www.service=vitta-site
+        - traefik.http.middlewares.vitta-www-redirect.redirectregex.regex=^https://www\.vittaodonto\.com\.br/(.*)
+        - traefik.http.middlewares.vitta-www-redirect.redirectregex.replacement=https://vittaodonto.com.br/$${1}
+        - traefik.http.middlewares.vitta-www-redirect.redirectregex.permanent=true
+
+        # ── http -> https ──
+        - traefik.http.routers.vitta-site-http.rule=Host(`vittaodonto.com.br`) || Host(`www.vittaodonto.com.br`)
+        - traefik.http.routers.vitta-site-http.entrypoints=web
+        - traefik.http.routers.vitta-site-http.middlewares=vitta-https-redirect
+        - traefik.http.routers.vitta-site-http.service=vitta-site
+        - traefik.http.middlewares.vitta-https-redirect.redirectscheme.scheme=https
+        - traefik.http.middlewares.vitta-https-redirect.redirectscheme.permanent=true
+
+networks:
+  ServPotainerNet:
+    external: true
+    name: ServPotainerNet
