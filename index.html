@@ -1,13 +1,471 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Numerare Assessoria Contábil</title>
-    <meta name="description" content="Contabilidade estratégica em Teresina para empresas que buscam crescimento, segurança fiscal e organização." />
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vitta Odonto | Estética e Reabilitação Oral em Teresina-PI</title>
+  <meta name="description" content="Clínica odontológica em Teresina, bairro Primavera. Implantes, próteses, aparelhos, lentes de contato dental, clareamento, canal e mais. Agende sua avaliação.">
+  <meta name="theme-color" content="#F8F4EC">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Vitta Odonto | Estética e Reabilitação Oral">
+  <meta property="og:description" content="Transformamos sorrisos com naturalidade. Agende sua avaliação em Teresina-PI.">
+  <meta property="og:locale" content="pt_BR">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- SEO local: dados estruturados (Google entende como clínica odontológica) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "name": "Vitta Odonto",
+    "description": "Estética e reabilitação oral em Teresina-PI",
+    "telephone": "+5586998615161",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua Professora Lídia Cunha, 2679",
+      "addressLocality": "Teresina",
+      "addressRegion": "PI",
+      "postalCode": "64003-530",
+      "addressCountry": "BR"
+    },
+    "sameAs": ["https://www.instagram.com/vitta.odonto"],
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "3" }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#topo" class="brand" aria-label="Vitta Odonto, início">
+        <svg class="brand__mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5C10.5 4 7.5 3.5 6 5.5c-1.5 2-.8 4.8-.2 7 .6 2.2.9 4.8 1.5 6.8.3 1 .8 1.7 1.5 1.7 1.1 0 1.1-2.8 1.8-4.3.3-.7.8-1 1.4-1s1.1.3 1.4 1c.7 1.5.7 4.3 1.8 4.3.7 0 1.2-.7 1.5-1.7.6-2 .9-4.6 1.5-6.8.6-2.2 1.3-5-.2-7-1.5-2-4.5-1.5-6 0z" fill="none" stroke="url(#gold)" stroke-width="1.4" stroke-linejoin="round"/><defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#D8B07A"/><stop offset="1" stop-color="#9A6E3E"/></linearGradient></defs></svg>
+        <span class="brand__text">
+          <strong>VITTA</strong>
+          <small>Odonto</small>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Principal">
+        <a href="#servicos">Tratamentos</a>
+        <a href="#sobre">A clínica</a>
+        <a href="#equipe">Equipe</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#depoimentos">Avaliações</a>
+        <a href="#faq">Dúvidas</a>
+        <a href="#contato">Contato</a>
+        <a href="#contato" class="btn btn--gold nav__cta" data-wa="Olá! Gostaria de agendar uma avaliação na Vitta Odonto.">Agendar avaliação</a>
+      </nav>
+
+      <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="topo">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow reveal">Estética e Reabilitação Oral · Teresina</p>
+          <h1 class="reveal">Transformamos sorrisos <em>com naturalidade.</em></h1>
+          <p class="lead reveal">Do clareamento ao implante, cuidamos da saúde e da estética do seu sorriso com planejamento individual, tecnologia e atenção em cada etapa.</p>
+
+          <div class="hero__actions reveal">
+            <a href="#contato" class="btn btn--gold btn--lg" data-wa="Olá! Vim pelo site e gostaria de agendar uma avaliação.">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-1.9 1.4-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.1-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5.2.6.8 2 .9 2.2.1.1.1.3 0 .5-.1.2-.2.3-.3.5-.2.2-.3.3-.5.5-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.7-.1.3.1 1.7.8 2 1 .3.1.5.2.6.3.1.2.1.8-.1 1.5z"/></svg>
+              Agendar avaliação
+            </a>
+            <a href="#servicos" class="btn btn--ghost btn--lg">Ver tratamentos</a>
+          </div>
+
+          <ul class="hero__proof reveal" aria-label="Destaques">
+            <li><strong>5,0</strong><span>★★★★★ no Google</span></li>
+            <li><strong>Dentistas</strong><span>Especialistas</span></li>
+            <li><strong>Primavera</strong><span>Teresina · PI</span></li>
+          </ul>
+        </div>
+
+        <div class="hero__visual reveal">
+          <!-- Troque por foto real da clínica/equipe: <img src="img/hero.jpg" alt="..."> -->
+          <div class="arch">
+            <svg class="arch__wave" viewBox="0 0 400 520" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M0 360 C 80 300, 160 420, 240 360 S 360 300, 400 340 V520 H0Z" fill="rgba(255,255,255,.35)"/>
+              <path d="M0 420 C 90 370, 170 470, 250 420 S 360 380, 400 410 V520 H0Z" fill="rgba(255,255,255,.35)"/>
+            </svg>
+            <svg class="arch__tooth" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5C10.5 4 7.5 3.5 6 5.5c-1.5 2-.8 4.8-.2 7 .6 2.2.9 4.8 1.5 6.8.3 1 .8 1.7 1.5 1.7 1.1 0 1.1-2.8 1.8-4.3.3-.7.8-1 1.4-1s1.1.3 1.4 1c.7 1.5.7 4.3 1.8 4.3.7 0 1.2-.7 1.5-1.7.6-2 .9-4.6 1.5-6.8.6-2.2 1.3-5-.2-7-1.5-2-4.5-1.5-6 0z" fill="none" stroke="#fff" stroke-width=".45" stroke-linejoin="round" opacity=".95"/></svg>
+            <span class="arch__note">espaço para foto real</span>
+          </div>
+
+          <div class="float float--rating">
+            <span class="float__stars">★★★★★</span>
+            <strong>5,0 no Google</strong>
+            <small>"Excelente atendimento"</small>
+          </div>
+          <div class="float float--tag">
+            <strong>Avaliação sem pressa</strong>
+            <small>Plano de tratamento claro</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAIXA ============ -->
+    <section class="strip" aria-label="Diferenciais">
+      <div class="container strip__inner">
+        <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.6-7-11a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 6.4-7 11-7 11z"/></svg>Atendimento humanizado</div>
+        <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Planejamento individual</div>
+        <div><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Hora marcada</div>
+        <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.4 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/></svg>Resultado natural</div>
+      </div>
+    </section>
+
+    <!-- ============ SERVIÇOS ============ -->
+    <section class="section" id="servicos">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Tratamentos</p>
+          <h2>Tudo para o seu sorriso, <em>em um só lugar</em></h2>
+          <p>Da prevenção à reabilitação completa. Cada tratamento começa com uma avaliação para entender o que você precisa e o que você deseja.</p>
+        </header>
+
+        <div class="cards">
+          <article class="card reveal">
+            <span class="card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v8"/><path d="M8 11h8l-1 4-1 6h-4l-1-6z"/></svg></span>
+            <h3>Implante</h3>
+            <p>Reposição de dentes perdidos com função e aparência naturais, planejada caso a caso.</p>
+          </article>
+          <article class="card reveal">
+            <span class="card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></span>
+            <h3>Clareamento</h3>
+            <p>Sorriso mais branco com segurança, protegendo o esmalte e a sensibilidade.</p>
+          </article>
+          <article class="card reveal">
+            <span class="card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10c1 5 0 12-3 15-1.2 1.2-2.8 1.2-4 0C7 16 6 9 7 4z"/><path d="M10 8c-.4 2.5 0 5 1 7"/></svg></span>
+            <h3>Lentes de contato dental</h3>
+            <p>Lâminas finas que ajustam cor e formato dos dentes, após avaliação para saber se são indicadas no seu caso.</p>
+          </article>
+          <article class="card reveal">
+            <span class="card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h20"/><rect x="4" y="9" width="4" height="6" rx="1"/><rect x="10" y="9" width="4" height="6" rx="1"/><rect x="16" y="9" width="4" height="6" rx="1"/></svg></span>
+            <h3>Aparelhos ortodônticos</h3>
+            <p>Alinhamento dos dentes e correção da mordida, com acompanhamento durante todo o tratamento.</p>
+          </article>
+          <article class="card reveal">
+            <span class="card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 4.2L18 9l-4.2 1.8L12 15l-1.8-4.2L6 9l4.2-1.8z"/><path d="M18.5 15l.8 1.7 1.7.8-1.7.8-.8 1.7-.8-1.7-1.7-.8 1.7-.8z"/></svg></span>
+            <h3>Limpeza</h3>
+            <p>Remoção de placa e tártaro para gengivas saudáveis e hálito fresco. A base de qualquer tratamento.</p>
+          </article>
+          <article class="card reveal">
+            <span class="card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4c2-1.5 4-1.5 6 0 2-1.5 4-1.5 6 0 1 4-1 7-1.5 10S15 21 13.5 20c-.8-.6-.8-3-1.5-3s-.7 2.4-1.5 3C9 21 8 17 7.5 14S5 8 6 4z"/></svg></span>
+            <h3>Restauração</h3>
+            <p>Reconstrução de dentes com cáries ou fraturas, com resina na cor do seu dente.</p>
+          </article>
+          <article class="card reveal">
+            <span class="card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13c0-5 3-8 8-8s8 3 8 8"/><path d="M6 13h2v4H6zM10.5 13h3v5h-3zM16 13h2v4h-2z"/></svg></span>
+            <h3>Prótese</h3>
+            <p>Devolve mastigação, fala e confiança, com acabamento estético e ajuste preciso.</p>
+          </article>
+          <article class="card reveal">
+            <span class="card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8l4 3 4-6 4 6 4-3-2 10H6z"/><path d="M6 21h12"/></svg></span>
+            <h3>Coroas em porcelana</h3>
+            <p>Recobrem dentes muito danificados, devolvendo resistência, função e aparência natural.</p>
+          </article>
+          <article class="card reveal">
+            <span class="card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c-3 0-5 2-5 5 0 4 2 5 2 8v5h6v-5c0-3 2-4 2-8 0-3-2-5-5-5z"/><path d="M10 9h4"/></svg></span>
+            <h3>Tratamento de canal</h3>
+            <p>Alívio da dor e preservação do seu dente natural, com conforto durante todo o procedimento.</p>
+          </article>
+          <article class="card reveal">
+            <span class="card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/><circle cx="12" cy="12" r="9"/></svg></span>
+            <h3>Extração dentária</h3>
+            <p>Quando indicada, feita com técnica cuidadosa e orientação completa para a recuperação.</p>
+          </article>
+        </div>
+
+        <p class="section__cta reveal"><a href="#contato" class="btn btn--dark" data-wa="Olá! Gostaria de saber mais sobre os tratamentos da Vitta Odonto.">Tirar dúvidas no WhatsApp</a></p>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE ============ -->
+    <section class="section section--sand" id="sobre">
+      <div class="container about">
+        <div class="about__visual reveal">
+          <img class="about__img" src="img/clinica.jpg" alt="Fachada da clínica Vitta Odonto" width="892" height="672" loading="lazy">
+          <div class="about__badge">
+            <strong>Estética</strong>
+            <span>+</span>
+            <strong>Reabilitação</strong>
+          </div>
+        </div>
+        <div class="about__copy reveal">
+          <p class="eyebrow">A clínica</p>
+          <h2>Saúde e beleza <em>caminham juntas</em></h2>
+          <p>A Vitta Odonto nasceu para unir duas coisas que andam lado a lado: um sorriso bonito e uma boca saudável. Aqui, você é ouvido antes de qualquer procedimento.</p>
+          <ul class="ticks">
+            <li>Avaliação completa e plano de tratamento explicado com clareza</li>
+            <li>Resultados naturais, que combinam com o seu rosto</li>
+            <li>Ambiente acolhedor, no bairro Primavera, em Teresina</li>
+            <li>Acompanhamento do início ao fim do tratamento</li>
+          </ul>
+          <a href="#contato" class="btn btn--gold" data-wa="Olá! Gostaria de conhecer a clínica e agendar uma avaliação.">Conhecer a clínica</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ POR DENTRO DA CLÍNICA ============ -->
+    <!-- ATENÇÃO: publicar somente com o termo de consentimento (TCLE) assinado
+         por cada paciente que aparece nas fotos (CFO 196/2019 e LGPD). -->
+    <section class="section section--dark" id="por-dentro">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Por dentro da clínica</p>
+          <h2>Aqui você é ouvido <em>antes de tratar</em></h2>
+          <p>Conversa, exame explicado e planejamento: veja como é o começo de um tratamento na Vitta.</p>
+        </header>
+        <div class="clips">
+          <figure class="clip reveal">
+            <div class="clip__frame">
+              <picture>
+                <source media="(prefers-reduced-motion: reduce)" srcset="img/por-dentro/alinhamento-planejamento.webp">
+                <img src="img/por-dentro/alinhamento-planejamento-anim.webp" alt="Dentista conversando com um paciente sobre o planejamento do tratamento" width="284" height="505" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <figcaption><strong>Alinhamento e planejamento</strong>Antes de começar, conversamos sobre o que você espera do tratamento.</figcaption>
+          </figure>
+          <figure class="clip reveal">
+            <div class="clip__frame">
+              <picture>
+                <source media="(prefers-reduced-motion: reduce)" srcset="img/por-dentro/explicando-o-exame.webp">
+                <img src="img/por-dentro/explicando-o-exame-anim.webp" alt="Dentista mostrando o raio-X na tela para pacientes" width="480" height="854" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <figcaption><strong>Cuidar também é explicar</strong>O exame é mostrado na tela para você entender cada etapa.</figcaption>
+          </figure>
+          <figure class="clip clip--zoom reveal">
+            <div class="clip__frame">
+              <img src="img/por-dentro/duvidas-implante.webp" alt="Dentista tirando dúvidas de uma paciente sobre implante" width="360" height="640" loading="lazy" decoding="async">
+            </div>
+            <figcaption><strong>Dúvidas sobre implante</strong>Suas perguntas são respondidas antes da instalação.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EQUIPE ============ -->
+    <section class="section" id="equipe">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Nossa equipe</p>
+          <h2>Quem vai <em>cuidar de você</em></h2>
+          <p>Profissionais dedicados a cada etapa do seu tratamento. Você é atendido por quem realmente domina o assunto.</p>
+        </header>
+        <div class="team">
+          <article class="doc reveal">
+            <div class="doc__photo"><img src="img/team/itallo.jpg" alt="Dr. Itallo Brito, Especialista em Implantes e Prótese" width="480" height="705" loading="lazy"></div>
+            <div class="doc__body">
+              <h3>Dr. Itallo Brito</h3>
+              <p class="doc__spec">Especialista em Implantes e Prótese</p>
+              <p class="doc__bio">Atua com Protocolo All-on-Four, explicando cada etapa com clareza e buscando resultados naturais para cada sorriso.</p>
+              <a href="#contato" class="doc__link" data-wa="Olá, Dr. Itallo! Vim pelo site da Vitta Odonto e gostaria de agendar uma consulta (Implante e Prótese).">Agendar com Dr. Itallo
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </article>
+          <article class="doc reveal">
+            <div class="doc__photo"><img src="img/team/wallex.jpg" alt="Dr. Wallex Candeira, Clínico Geral e Cirurgia Oral" width="480" height="705" loading="lazy"></div>
+            <div class="doc__body">
+              <h3>Dr. Wallex Candeira</h3>
+              <p class="doc__spec">Clínico Geral e Cirurgia Oral</p>
+              <p class="doc__bio">Na linha de frente das urgências da clínica, com forte atuação em cirurgias. Foco em devolver conforto e saúde no menor tempo possível.</p>
+              <a href="#contato" class="doc__link" data-wa="Olá, Dr. Wallex! Vim pelo site da Vitta Odonto e gostaria de agendar uma consulta (Clínico Geral).">Agendar com Dr. Wallex
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COMO FUNCIONA ============ -->
+    <section class="section" id="como-funciona">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Como funciona</p>
+          <h2>Do primeiro contato <em>ao novo sorriso</em></h2>
+        </header>
+        <ol class="steps">
+          <li class="reveal"><span class="steps__n">1</span><h3>Você nos chama</h3><p>Pelo WhatsApp ou telefone. Escolhemos o melhor dia e horário para você.</p></li>
+          <li class="reveal"><span class="steps__n">2</span><h3>Avaliação</h3><p>Conversamos, examinamos e entendemos o que você precisa e o que sonha para o seu sorriso.</p></li>
+          <li class="reveal"><span class="steps__n">3</span><h3>Plano claro</h3><p>Você recebe o plano de tratamento, etapas e prazos, para decidir com tranquilidade.</p></li>
+          <li class="reveal"><span class="steps__n">4</span><h3>Tratamento</h3><p>Cuidamos de cada etapa com técnica, conforto e acompanhamento próximo.</p></li>
+          <li class="reveal"><span class="steps__n">5</span><h3>Pós-tratamento</h3><p>Orientações de cuidado e retornos para acompanhar e manter o resultado.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ AVALIAÇÕES ============ -->
+    <section class="section section--dark" id="depoimentos">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Avaliações</p>
+          <h2>Quem já passou por aqui <em>recomenda</em></h2>
+          <p class="rating-line"><span class="stars">★★★★★</span> <strong>5,0</strong> · avaliações no Google</p>
+        </header>
+        <div class="quotes">
+          <figure class="quote reveal">
+            <span class="stars">★★★★★</span>
+            <blockquote>"Excelente atendimento, profissionais capacitados e atenciosos."</blockquote>
+            <figcaption>Paciente · Avaliação no Google</figcaption>
+          </figure>
+          <figure class="quote reveal">
+            <span class="stars">★★★★★</span>
+            <blockquote>"Dr Wallex é altamente capacitado, fiquei satisfeito…"</blockquote>
+            <figcaption>Paciente · Avaliação no Google</figcaption>
+          </figure>
+          <figure class="quote quote--cta reveal">
+            <p>Foi bem atendido na Vitta?</p>
+            <a class="btn btn--gold" href="https://www.google.com/maps/search/?api=1&query=Cl%C3%ADnica+VITTA+ODONTO+Teresina" target="_blank" rel="noopener">Avaliar no Google</a>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section" id="faq">
+      <div class="container faq">
+        <header class="section__head section__head--left reveal">
+          <p class="eyebrow">Dúvidas frequentes</p>
+          <h2>Antes de <em>agendar</em></h2>
+          <p>Não encontrou o que procurava? Fale com a gente, respondemos com prazer.</p>
+        </header>
+        <div class="faq__list reveal">
+          <details>
+            <summary>Como agendo minha avaliação?</summary>
+            <p>É só clicar em qualquer botão "Agendar avaliação" para falar com a clínica pelo WhatsApp, ou ligar para (86) 99861-5161.</p>
+          </details>
+          <details>
+            <summary>Preciso fazer exames antes de ir?</summary>
+            <p>Não. Na avaliação a equipe examina e, se necessário, solicita exames complementares.</p>
+          </details>
+          <details>
+            <summary>O clareamento causa sensibilidade?</summary>
+            <p>Pode causar de forma leve e passageira em algumas pessoas. A técnica e o produto são escolhidos conforme o seu caso para reduzir esse desconforto.</p>
+          </details>
+          <details>
+            <summary>Quais as formas de pagamento?</summary>
+            <p>Os valores e condições são apresentados na avaliação, junto com o plano de tratamento. <!-- CONFIRMAR com o cliente: parcelamento, convênios, PIX --></p>
+          </details>
+          <details>
+            <summary>Onde fica a clínica?</summary>
+            <p>Rua Professora Lídia Cunha, 2679, bairro Primavera, Teresina-PI, CEP 64003-530.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTATO ============ -->
+    <section class="section section--sand" id="contato">
+      <div class="container contact">
+        <div class="contact__info reveal">
+          <p class="eyebrow">Contato</p>
+          <h2>Agende sua <em>avaliação</em></h2>
+          <p>Conte um pouco do que você precisa. Abrimos o WhatsApp já com a sua mensagem pronta.</p>
+
+          <ul class="contact__list">
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6 7-12a7 7 0 0 0-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              <span>Rua Professora Lídia Cunha, 2679<br>Bairro Primavera · Teresina-PI · 64003-530</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+              <a href="tel:+5586998615161">(86) 99861-5161</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+              <a href="https://www.instagram.com/vitta.odonto" target="_blank" rel="noopener">@vitta.odonto</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              <span>Atendimento com hora marcada <!-- CONFIRMAR horários com o cliente --></span>
+            </li>
+          </ul>
+        </div>
+
+        <form class="form reveal" id="form" novalidate>
+          <label>Seu nome
+            <input type="text" name="nome" autocomplete="name" required placeholder="Como podemos te chamar?">
+          </label>
+          <label>Tratamento de interesse
+            <select name="tratamento">
+              <option value="uma avaliação geral">Avaliação geral</option>
+              <option>Implante</option>
+              <option>Clareamento</option>
+              <option>Lentes de contato dental</option>
+              <option>Aparelhos ortodônticos</option>
+              <option>Limpeza</option>
+              <option>Restauração</option>
+              <option>Prótese</option>
+              <option>Coroas em porcelana</option>
+              <option>Tratamento de canal</option>
+              <option>Extração dentária</option>
+            </select>
+          </label>
+          <label>Melhor período
+            <select name="periodo">
+              <option>Manhã</option>
+              <option>Tarde</option>
+              <option>Indiferente</option>
+            </select>
+          </label>
+          <p class="form__error" id="formError" role="alert" hidden>Por favor, informe seu nome.</p>
+          <button type="submit" class="btn btn--gold btn--lg btn--block">Enviar pelo WhatsApp</button>
+          <small>Ao enviar, você será direcionado ao WhatsApp. Não guardamos seus dados neste site.</small>
+        </form>
+      </div>
+
+      <div class="container map reveal">
+        <iframe
+          title="Mapa: Vitta Odonto, Teresina"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=Rua+Professora+L%C3%ADdia+Cunha,+2679,+Primavera,+Teresina+-+PI&output=embed"></iframe>
+        <a class="btn btn--ghost" target="_blank" rel="noopener"
+           href="https://www.google.com/maps/dir/?api=1&destination=Rua+Professora+L%C3%ADdia+Cunha,+2679,+Primavera,+Teresina+-+PI">Traçar rota</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <strong class="footer__brand">VITTA <small>Odonto</small></strong>
+        <p>Reabilitação e Estética · Teresina-PI</p>
+      </div>
+      <nav aria-label="Rodapé">
+        <a href="#servicos">Tratamentos</a>
+        <a href="#sobre">A clínica</a>
+        <a href="#equipe">Equipe</a>
+        <a href="#faq">Dúvidas</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <p class="footer__legal">© <span id="year"></span> Vitta Odonto. Todos os direitos reservados.<br>
+        Responsável técnico: Dr. Itallo Brito · CRO-PI 3911
+      </p>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante WhatsApp -->
+  <a class="wa-float" href="#contato" data-wa="Olá! Vim pelo site da Vitta Odonto." aria-label="Falar no WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-1.9 1.4-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.1-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5.2.6.8 2 .9 2.2.1.1.1.3 0 .5-.1.2-.2.3-.3.5-.2.2-.3.3-.5.5-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.7-.1.3.1 1.7.8 2 1 .3.1.5.2.6.3.1.2.1.8-.1 1.5z"/></svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
 </html>

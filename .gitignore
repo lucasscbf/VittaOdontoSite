@@ -1,4 +1,4 @@
-node_modules
-dist
-.cache
-.env
+proposta/
+img/team/imagens novas/
+*.zip
+previa-melhorias/
