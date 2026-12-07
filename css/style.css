@@ -370,3 +370,19 @@ body.menu-open { overflow: hidden; }
   .card h3 { font-size: 23px; margin-bottom: 4px; }
   .card p { font-size: 14.5px; line-height: 1.5; }
 }
+
+/* ---------- Aviso de cookies e privacidade ---------- */
+.cookies { position: fixed; z-index: 92; left: 16px; bottom: 16px; max-width: 440px; background: var(--cream); color: var(--ink); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 18px 20px; font-size: 14.5px; line-height: 1.5; }
+.cookies p { margin: 0 0 14px; }
+.cookies div { display: flex; gap: 10px; }
+.cookies .btn { flex: 1; min-height: 44px; padding: 10px 16px; }
+.footer__legal a, .link-btn { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.link-btn { background: none; border: 0; padding: 8px 0; font: inherit; cursor: pointer; }
+.texto { max-width: 760px; padding: 130px 0 80px; }
+.texto h1 { font-size: clamp(34px, 5vw, 52px); margin-bottom: 20px; }
+.texto h2 { font-size: 28px; margin: 36px 0 12px; }
+.texto p, .texto li { color: var(--ink-soft); }
+@media (max-width: 700px) {
+  .cookies { left: 8px; right: 8px; bottom: 8px; max-width: none; }
+  .has-cookies .wa-float { bottom: calc(var(--cookies-h) + 20px); }
+}
