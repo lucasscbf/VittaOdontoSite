@@ -11,6 +11,11 @@
   <meta property="og:title" content="Vitta Odonto | Estética e Reabilitação Oral">
   <meta property="og:description" content="Transformamos sorrisos com naturalidade. Agende sua avaliação em Teresina-PI.">
   <meta property="og:locale" content="pt_BR">
+  <!-- Ao publicar: trocar por endereço completo (https://dominio/img/compartilhar.jpg) -->
+  <meta property="og:image" content="img/compartilhar.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="img/itallo-topo.webp">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -33,8 +38,8 @@
       "postalCode": "64003-530",
       "addressCountry": "BR"
     },
-    "sameAs": ["https://www.instagram.com/vitta.odonto"],
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "3" }
+    "image": "img/clinica.jpg",
+    "sameAs": ["https://www.instagram.com/vitta.odonto"]
   }
   </script>
 </head>
@@ -60,7 +65,7 @@
         <a href="#depoimentos">Avaliações</a>
         <a href="#faq">Dúvidas</a>
         <a href="#contato">Contato</a>
-        <a href="#contato" class="btn btn--gold nav__cta" data-wa="Olá! Gostaria de agendar uma avaliação na Vitta Odonto.">Agendar avaliação</a>
+        <a href="https://wa.me/5586998615161?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Vitta%20Odonto." class="btn btn--gold nav__cta" target="_blank" rel="noopener">Agendar avaliação</a>
       </nav>
 
       <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
@@ -68,6 +73,7 @@
       </button>
     </div>
   </header>
+  <div class="scrim" id="scrim" hidden></div>
 
   <main id="conteudo">
 
@@ -75,34 +81,28 @@
     <section class="hero" id="topo">
       <div class="container hero__grid">
         <div class="hero__copy">
-          <p class="eyebrow reveal">Estética e Reabilitação Oral · Teresina</p>
-          <h1 class="reveal">Transformamos sorrisos <em>com naturalidade.</em></h1>
-          <p class="lead reveal">Do clareamento ao implante, cuidamos da saúde e da estética do seu sorriso com planejamento individual, tecnologia e atenção em cada etapa.</p>
+          <p class="eyebrow">Estética e Reabilitação Oral · Teresina</p>
+          <h1>Transformamos sorrisos <em>com naturalidade.</em></h1>
+          <p class="lead">Do clareamento ao implante, cuidamos da saúde e da estética do seu sorriso com planejamento individual, tecnologia e atenção em cada etapa.</p>
 
-          <div class="hero__actions reveal">
-            <a href="#contato" class="btn btn--gold btn--lg" data-wa="Olá! Vim pelo site e gostaria de agendar uma avaliação.">
+          <div class="hero__actions">
+            <a href="https://wa.me/5586998615161?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." class="btn btn--gold btn--lg" target="_blank" rel="noopener">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-1.9 1.4-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.1-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5.2.6.8 2 .9 2.2.1.1.1.3 0 .5-.1.2-.2.3-.3.5-.2.2-.3.3-.5.5-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.7-.1.3.1 1.7.8 2 1 .3.1.5.2.6.3.1.2.1.8-.1 1.5z"/></svg>
               Agendar avaliação
             </a>
             <a href="#servicos" class="btn btn--ghost btn--lg">Ver tratamentos</a>
           </div>
 
-          <ul class="hero__proof reveal" aria-label="Destaques">
+          <ul class="hero__proof" aria-label="Destaques">
             <li><strong>5,0</strong><span>★★★★★ no Google</span></li>
             <li><strong>Dentistas</strong><span>Especialistas</span></li>
             <li><strong>Primavera</strong><span>Teresina · PI</span></li>
           </ul>
         </div>
 
-        <div class="hero__visual reveal">
-          <!-- Troque por foto real da clínica/equipe: <img src="img/hero.jpg" alt="..."> -->
+        <div class="hero__visual">
           <div class="arch">
-            <svg class="arch__wave" viewBox="0 0 400 520" preserveAspectRatio="none" aria-hidden="true">
-              <path d="M0 360 C 80 300, 160 420, 240 360 S 360 300, 400 340 V520 H0Z" fill="rgba(255,255,255,.35)"/>
-              <path d="M0 420 C 90 370, 170 470, 250 420 S 360 380, 400 410 V520 H0Z" fill="rgba(255,255,255,.35)"/>
-            </svg>
-            <svg class="arch__tooth" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5C10.5 4 7.5 3.5 6 5.5c-1.5 2-.8 4.8-.2 7 .6 2.2.9 4.8 1.5 6.8.3 1 .8 1.7 1.5 1.7 1.1 0 1.1-2.8 1.8-4.3.3-.7.8-1 1.4-1s1.1.3 1.4 1c.7 1.5.7 4.3 1.8 4.3.7 0 1.2-.7 1.5-1.7.6-2 .9-4.6 1.5-6.8.6-2.2 1.3-5-.2-7-1.5-2-4.5-1.5-6 0z" fill="none" stroke="#fff" stroke-width=".45" stroke-linejoin="round" opacity=".95"/></svg>
-            <span class="arch__note">espaço para foto real</span>
+            <img src="img/itallo-topo.webp" alt="Dr. Itallo Brito, responsável técnico da Vitta Odonto" width="800" height="1057" fetchpriority="high">
           </div>
 
           <div class="float float--rating">
@@ -111,8 +111,8 @@
             <small>"Excelente atendimento"</small>
           </div>
           <div class="float float--tag">
-            <strong>Avaliação sem pressa</strong>
-            <small>Plano de tratamento claro</small>
+            <strong>Dr. Itallo Brito</strong>
+            <small>Implantes e Prótese · CRO-PI 3911</small>
           </div>
         </div>
       </div>
@@ -190,7 +190,7 @@
           </article>
         </div>
 
-        <p class="section__cta reveal"><a href="#contato" class="btn btn--dark" data-wa="Olá! Gostaria de saber mais sobre os tratamentos da Vitta Odonto.">Tirar dúvidas no WhatsApp</a></p>
+        <p class="section__cta reveal"><a href="https://wa.me/5586998615161?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20os%20tratamentos%20da%20Vitta%20Odonto." class="btn btn--dark" target="_blank" rel="noopener">Tirar dúvidas no WhatsApp</a></p>
       </div>
     </section>
 
@@ -215,7 +215,28 @@
             <li>Ambiente acolhedor, no bairro Primavera, em Teresina</li>
             <li>Acompanhamento do início ao fim do tratamento</li>
           </ul>
-          <a href="#contato" class="btn btn--gold" data-wa="Olá! Gostaria de conhecer a clínica e agendar uma avaliação.">Conhecer a clínica</a>
+          <a href="https://wa.me/5586998615161?text=Ol%C3%A1%21%20Gostaria%20de%20conhecer%20a%20cl%C3%ADnica%20e%20agendar%20uma%20avalia%C3%A7%C3%A3o." class="btn btn--gold" target="_blank" rel="noopener">Conhecer a clínica</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LABORATÓRIO ============ -->
+    <section class="section" id="laboratorio">
+      <div class="container lab">
+        <div class="lab__copy reveal">
+          <p class="eyebrow">Laboratório próprio</p>
+          <h2>Próteses feitas aqui, <em>entregas mais rápidas</em></h2>
+          <p>A Vitta Odonto conta com laboratório de prótese dentária próprio. Com o dentista e o laboratório trabalhando juntos, sua prótese não precisa ir e voltar de outra empresa.</p>
+          <ul class="ticks">
+            <li>Prazos de entrega mais curtos</li>
+            <li>Ajustes feitos com mais agilidade</li>
+            <li>Comunicação direta entre o dentista e o laboratório</li>
+            <li>Sua prótese acompanhada de perto em cada etapa</li>
+          </ul>
+          <a href="https://wa.me/5586998615161?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20pr%C3%B3teses%20e%20o%20laborat%C3%B3rio%20da%20Vitta%20Odonto." class="btn btn--gold" target="_blank" rel="noopener">Perguntar sobre próteses</a>
+        </div>
+        <div class="lab__visual reveal">
+          <img class="lab__img" src="img/laboratorio.webp" alt="Laboratório de prótese dentária da Vitta Odonto, com bancadas e equipamentos" width="1200" height="900" loading="lazy" decoding="async">
         </div>
       </div>
     </section>
@@ -274,7 +295,7 @@
               <h3>Dr. Itallo Brito</h3>
               <p class="doc__spec">Especialista em Implantes e Prótese</p>
               <p class="doc__bio">Atua com Protocolo All-on-Four, explicando cada etapa com clareza e buscando resultados naturais para cada sorriso.</p>
-              <a href="#contato" class="doc__link" data-wa="Olá, Dr. Itallo! Vim pelo site da Vitta Odonto e gostaria de agendar uma consulta (Implante e Prótese).">Agendar com Dr. Itallo
+              <a href="https://wa.me/5586998615161?text=Ol%C3%A1%2C%20Dr.%20Itallo%21%20Vim%20pelo%20site%20da%20Vitta%20Odonto%20e%20gostaria%20de%20agendar%20uma%20consulta%20%28Implante%20e%20Pr%C3%B3tese%29." class="doc__link" target="_blank" rel="noopener">Agendar com Dr. Itallo
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
             </div>
           </article>
@@ -284,7 +305,7 @@
               <h3>Dr. Wallex Candeira</h3>
               <p class="doc__spec">Clínico Geral e Cirurgia Oral</p>
               <p class="doc__bio">Na linha de frente das urgências da clínica, com forte atuação em cirurgias. Foco em devolver conforto e saúde no menor tempo possível.</p>
-              <a href="#contato" class="doc__link" data-wa="Olá, Dr. Wallex! Vim pelo site da Vitta Odonto e gostaria de agendar uma consulta (Clínico Geral).">Agendar com Dr. Wallex
+              <a href="https://wa.me/5586998615161?text=Ol%C3%A1%2C%20Dr.%20Wallex%21%20Vim%20pelo%20site%20da%20Vitta%20Odonto%20e%20gostaria%20de%20agendar%20uma%20consulta%20%28Cl%C3%ADnico%20Geral%29." class="doc__link" target="_blank" rel="noopener">Agendar com Dr. Wallex
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
             </div>
           </article>
@@ -399,7 +420,7 @@
 
         <form class="form reveal" id="form" novalidate>
           <label>Seu nome
-            <input type="text" name="nome" autocomplete="name" required placeholder="Como podemos te chamar?">
+            <input type="text" name="nome" autocomplete="name" required aria-describedby="formError" placeholder="Como podemos te chamar?">
           </label>
           <label>Tratamento de interesse
             <select name="tratamento">
@@ -451,6 +472,7 @@
       <nav aria-label="Rodapé">
         <a href="#servicos">Tratamentos</a>
         <a href="#sobre">A clínica</a>
+        <a href="#laboratorio">Laboratório</a>
         <a href="#equipe">Equipe</a>
         <a href="#faq">Dúvidas</a>
         <a href="#contato">Contato</a>
@@ -462,7 +484,7 @@
   </footer>
 
   <!-- Botão flutuante WhatsApp -->
-  <a class="wa-float" href="#contato" data-wa="Olá! Vim pelo site da Vitta Odonto." aria-label="Falar no WhatsApp">
+  <a class="wa-float" href="https://wa.me/5586998615161?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Vitta%20Odonto." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
     <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-1.9 1.4-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.1-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5.2.6.8 2 .9 2.2.1.1.1.3 0 .5-.1.2-.2.3-.3.5-.2.2-.3.3-.5.5-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.7-.1.3.1 1.7.8 2 1 .3.1.5.2.6.3.1.2.1.8-.1 1.5z"/></svg>
   </a>
 

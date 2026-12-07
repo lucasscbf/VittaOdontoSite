@@ -5,8 +5,8 @@
 /* Número único de WhatsApp do site (DDI + DDD + número, só dígitos): (86) 99861-5161 */
 const WHATSAPP_NUMBER = "5586998615161";
 
-const waLink = (text, number = WHATSAPP_NUMBER) =>
-  `https://wa.me/${number}?text=${encodeURIComponent(text)}`;
+const waLink = (text) =>
+  `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
 
 /* Header: fundo ao rolar */
 const header = document.getElementById("header");
@@ -17,23 +17,27 @@ window.addEventListener("scroll", onScroll, { passive: true });
 /* Menu mobile */
 const burger = document.getElementById("burger");
 const nav = document.getElementById("nav");
+const scrim = document.getElementById("scrim");
+const behind = document.querySelectorAll("main, .footer, .wa-float");
 const setMenu = (open) => {
   nav.classList.toggle("is-open", open);
   burger.setAttribute("aria-expanded", String(open));
   burger.setAttribute("aria-label", open ? "Fechar menu" : "Abrir menu");
+  scrim.hidden = !open;
+  document.body.classList.toggle("menu-open", open);
+  behind.forEach((el) => (el.inert = open));
 };
-burger.addEventListener("click", () => setMenu(!nav.classList.contains("is-open")));
+const isOpen = () => nav.classList.contains("is-open");
+burger.addEventListener("click", () => setMenu(!isOpen()));
+scrim.addEventListener("click", () => setMenu(false));
 nav.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => setMenu(false)));
-document.addEventListener("keydown", (e) => e.key === "Escape" && setMenu(false));
-
-/* Botões com data-wa abrem o WhatsApp com mensagem pronta.
-   data-wa-number (opcional) direciona para o WhatsApp de um profissional específico. */
-document.querySelectorAll("[data-wa]").forEach((el) => {
-  el.addEventListener("click", (e) => {
-    e.preventDefault();
-    window.open(waLink(el.dataset.wa, el.dataset.waNumber), "_blank", "noopener");
-  });
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && isOpen()) {
+    setMenu(false);
+    burger.focus();
+  }
 });
+window.matchMedia("(min-width: 1021px)").addEventListener("change", (e) => e.matches && setMenu(false));
 
 /* Formulário -> mensagem no WhatsApp */
 const form = document.getElementById("form");
@@ -47,11 +51,13 @@ form.addEventListener("submit", (e) => {
   if (!nome) {
     formError.hidden = false;
     nameInput.classList.add("is-invalid");
+    nameInput.setAttribute("aria-invalid", "true");
     nameInput.focus();
     return;
   }
   formError.hidden = true;
   nameInput.classList.remove("is-invalid");
+  nameInput.removeAttribute("aria-invalid");
 
   const msg =
     `Olá! Meu nome é ${nome}. Gostaria de agendar ${data.get("tratamento")}. ` +
@@ -61,6 +67,7 @@ form.addEventListener("submit", (e) => {
 form.elements.nome.addEventListener("input", (e) => {
   if (e.target.value.trim()) {
     e.target.classList.remove("is-invalid");
+    e.target.removeAttribute("aria-invalid");
     formError.hidden = true;
   }
 });
@@ -68,6 +75,7 @@ form.elements.nome.addEventListener("input", (e) => {
 /* Animação de entrada ao rolar */
 const items = document.querySelectorAll(".reveal");
 if ("IntersectionObserver" in window) {
+  document.documentElement.classList.add("js");
   const io = new IntersectionObserver(
     (entries) => entries.forEach((en) => {
       if (en.isIntersecting) {
